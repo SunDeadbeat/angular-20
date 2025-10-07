@@ -1,0 +1,20 @@
+{
+  "/api/ip": {
+    "target": "https://jsonip.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/api/ip": "" }
+  },
+  "/api/ipv4": {
+    "target": "https://ipv4.jsonip.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/api/ipv4": "" }
+  },
+  "/api/ipv6": {
+    "target": "https://ipv6.jsonip.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/api/ipv6": "" }
+  }
+}
